@@ -4,6 +4,15 @@ Projeto de estudo em **Machine Learning & Modelling (FIAP)** com foco na compree
 
 > **Importante:** toda a base é **simulada**. Os dados, indicadores e resultados não são registros reais de clientes ou operações da Sem Parar Empresas. O projeto não é uma ferramenta oficial da empresa.
 
+## Integrantes
+
+| Nome | RM |
+|---|---|
+| Caio Nicolav | 574784 |
+| Leonardo Ferreira | 566554 |
+| Guilherme Gianini | 576746 |
+| Guilherme Stefani | 574442 |
+
 ## Objetivo
 
 Investigar a composição e a evolução do custo operacional por quilômetro de veículos de diferentes categorias, validando a qualidade dos registros e documentando padrões relevantes para uma futura previsão do custo do mês seguinte.
